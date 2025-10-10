@@ -1,0 +1,35 @@
+.authCont {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  border: 2px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  left: 34%;
+}
+.authContInp {
+  width: 300px;
+  height: 50px;
+  font-size: xx-large;
+}
+.btnCont {
+  display: flex;
+  width: 100%;
+  height: 30px;
+  justify-content: space-evenly;
+}
+.enteredBtn {
+  width: 300px;
+  height: 20px;
+  width: 150px;
+  border: 2px solid black;
+  text-align: center;
+}
+.enteredBtn:hover {
+  cursor: pointer;
+  border: 2px solid transparent;
+  background-color: black;
+  color: white;
+}

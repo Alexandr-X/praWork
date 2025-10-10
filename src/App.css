@@ -1,0 +1,48 @@
+.userTypeCont {
+  width: 100%;
+  height: 100%;
+}
+.userTypeContUnit1,
+.userTypeContUnit2 {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  text-align: center;
+  border: 2px solid black;
+  transition: all 0.5s;
+}
+.userTypeContUnit1 {
+  left: 40%;
+}
+.userTypeContUnit2 {
+  right: 40%;
+}
+.userTypeContUnit1:hover,
+.userTypeContUnit2:hover {
+  cursor: pointer;
+  width: 150px;
+  height: 50px;
+}
+.userTypeContUnit1:hover {
+  left: 39%;
+}
+.userTypeContUnit2:hover {
+  right: 39%;
+}
+.backToFirtScreen {
+  position: absolute;
+  font-size: x-large;
+  right: 35%;
+  width: 30px;
+  height: 30px;
+  border: 2px solid red;
+  transition: all 0.5s;
+  background-color: white;
+}
+.backToFirtScreen:hover {
+  cursor: pointer;
+  color: red;
+  border: 2px solid black;
+  border-radius: 40%;
+  border: 2px solid black;
+}
