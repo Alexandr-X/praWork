@@ -1,21 +1,49 @@
 .headerCont {
-  width: 100%;
+  width: 98%;
   height: 10%;
   border-bottom: 2px solid black;
   display: flex;
   justify-content: space-between;
 }
-.sideOfHeader {
-  width: 20%;
+.websiteNameCont {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-evenly;
+  width: 50%;
+  justify-content: center;
   align-items: center;
 }
-.headerImages {
+.websiteName {
+  height: 30px;
+  font-size: 25px;
+  font-weight: 900;
+}
+.sideOfHeader {
+  width: 30%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.headerImages,
+.websiteLogo {
   width: 50px;
   height: 50px;
-  &:hover {
-    cursor: pointer;
-  }
+  transition: all 0.5s;
+}
+.headerImages:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+.goToMessegeBtn {
+  height: 50px;
+  font-size: x-large;
+  padding-top: 1%;
+}
+.goToMessegeBtn {
+  border: 2px solid transparent;
+  transition: all 0.5s;
+}
+.goToMessegeBtn:hover {
+  cursor: pointer;
+  border: 2px solid black;
 }
