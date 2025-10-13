@@ -1,0 +1,21 @@
+.vacancyUnit {
+  width: 80%;
+  height: 240px;
+  border: 2px solid black;
+  display: flex;
+  flex-wrap: wrap;
+}
+.vacancyUnit h2 {
+  width: 100%;
+  text-align: center;
+}
+.vacancyUnit div {
+  width: 100%;
+  text-align: left;
+  padding-left: 5%;
+}
+.vacancyUnit button {
+  width: 100px;
+  height: 20px;
+  background-color: white;
+}

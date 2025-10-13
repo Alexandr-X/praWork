@@ -1,4 +1,57 @@
 .mainCont {
   width: 100%;
   height: 70%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.findCont,
+.vacancy {
+  width: 100%;
+}
+.searchVacancyCont input {
+  width: 60%;
+  height: 40px;
+  font-size: 20px;
+}
+
+.mainSerchCont {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.searchVacancyCont {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  height: 60px;
+  width: 100%;
+}
+
+.searchVacancyCont button {
+  width: 100px;
+  height: 40px;
+  background-color: white;
+  font-size: 20px;
+  transition: 0.5s all;
+}
+.searchVacancyCont button:hover {
+  cursor: pointer;
+  color: red;
+}
+.filtersCont {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+}
+.filterUnit {
+  margin-left: 8.6%;
+  font-size: 20px;
+  width: 200px;
+  height: 40px;
+  padding-top: 8px;
+  background-color: rgb(224, 223, 223);
+  border-radius: 10px;
 }
