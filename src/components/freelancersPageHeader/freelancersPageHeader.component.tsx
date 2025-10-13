@@ -9,11 +9,15 @@ export const FreelancersPageHeader = () => {
     <div className="headerCont">
       <div className="sideOfHeader">
         {" "}
-        <div>
-          <img className="headerImages" src="" alt="websiteLogo" />
+        <div className="websiteNameCont">
+          <img
+            className="websiteLogo"
+            src="https://api.deepai.org/job-view-file/2465847d-5e41-408a-97d0-7569b66fb43d/outputs/output.jpg"
+            alt="websiteLogo"
+          />
           <p className="websiteName">pracaWork</p>
         </div>
-        <div className="goToMessegeBtn">messeges</div>
+        <p className="goToMessegeBtn">messeges</p>
       </div>
 
       <div className="sideOfHeader">
