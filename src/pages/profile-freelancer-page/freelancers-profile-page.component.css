@@ -1,0 +1,53 @@
+.frelancersProfileCont {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 2% 8%;
+}
+
+.freelancerInfoCont {
+  display: flex;
+  height: 20vh;
+  width: 100%;
+}
+.mainInfoOfFreelancer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+}
+.mainInfoOfFreelancer p {
+  width: 100%;
+  padding-left: 40px;
+  text-align: left;
+}
+.freelancerInfoCont button {
+  width: 100px;
+  height: 35px;
+}
+.editBtnCont {
+  width: 100%;
+}
+.editBtnCont button {
+  background-color: white;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.editBtnCont button:hover {
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.freelancersProfileEdit {
+  height: 35px;
+  width: 100px;
+  font-size: 14px;
+}
+.frelancersDesribtion {
+  border: 2px solid black;
+  border-radius: 10px;
+  width: 100%;
+  height: 30vh;
+}

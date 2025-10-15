@@ -1,10 +1,16 @@
 import { useState } from "react";
 import "./freelancersPageHeader.style.css";
+import { useNavigate } from "react-router";
 
 export const FreelancersPageHeader = () => {
+  const navigator = useNavigate();
   const [profileLogo, setProfileLogo] = useState<string>(
     "https://cdn-icons-png.freepik.com/512/9650/9650503.png?ga=GA1.1.539172598.1740419676"
   );
+
+  const handleOnProfileBnClick = () => {
+    navigator("/freelacnerProfilePage");
+  };
   return (
     <div className="headerCont">
       <div className="sideOfHeader">
@@ -16,7 +22,7 @@ export const FreelancersPageHeader = () => {
         <div className="goToMessegeBtn">messeges</div>
       </div>
 
-      <div className="sideOfHeader">
+      <div className="sideOfHeader" onClick={handleOnProfileBnClick}>
         {" "}
         <img
           className="headerImages"
